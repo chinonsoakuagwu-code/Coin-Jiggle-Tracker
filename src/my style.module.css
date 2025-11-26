@@ -1,0 +1,14 @@
+.logo{
+    color: red;
+    text-align: center;
+}
+
+.logo:hover{
+    background-color: red;
+    color: aliceblue;
+}
+
+.pitch{
+    font-style: oblique;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
